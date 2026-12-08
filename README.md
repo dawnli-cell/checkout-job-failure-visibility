@@ -54,3 +54,7 @@ The example above stays intentionally small. For production use, there are a few
 **Checkout Job Failure Visibility: Scheduled / background work**
 - **Checkout Job Failure Visibility:** Server-side jobs continue running and **consuming credit**; monitor `GET /v1/account/usage` and configure an auto-recharge threshold.
 - **Checkout Job Failure Visibility:** Keep handlers idempotent and rely on the queue's ack/retry behavior so a redelivery does not double-process.
+
+## Further reading
+
+- [How to Debug Stale Feature Flags — Checkout Cache Polling and Server Mismatch](docs/how-to-debug-stale-feature-flags-checkout-cache-p-1o22ft.md)
