@@ -57,4 +57,5 @@ The example above stays intentionally small. For production use, there are a few
 
 ## Further reading
 
+- [SaaS API Metrics-Based Failure Alerting: Retention Gates for Checkout Rollbacks](docs/saas-api-metrics-based-failure-alerting-retention-1r5ols.md)
 - [How to Debug Stale Feature Flags — Checkout Cache Polling and Server Mismatch](docs/how-to-debug-stale-feature-flags-checkout-cache-p-1o22ft.md)
